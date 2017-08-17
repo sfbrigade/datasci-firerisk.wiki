@@ -6,5 +6,6 @@ The mapping software will allow the user to type in an address and see fire-rela
 
 ## Table of Contents
 * Project Background
+* Project Workflow
 * Data Dictionary
-* Model Descriptio
+* Model Description
