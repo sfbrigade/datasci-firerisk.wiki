@@ -18,6 +18,8 @@ By knowing the fire risk in a certain home, residents can be more prepared with 
 
 We are trying to build a web map using data from SF Open Data to help the general public and SFFD understand their fire risk.
 
+## Background
+
 ## Map Visualization Wishlist
 
 * **Recommendations on where to inspect next.**  Ex. Riskiest properties that can be inspected within a year that have not received an inspection in the last 3 years?
