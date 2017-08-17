@@ -17,3 +17,10 @@
 By knowing the fire risk in a certain home, residents can be more prepared with fires, and fire departments can delegate educational/inspections resources more efficiently.
 
 We are trying to build a web map using data from SF Open Data to help the general public and SFFD understand their fire risk.
+
+## Map Visualization Wishlist
+
+* **Recommendations on where to inspect next.**  Ex. Riskiest properties that can be inspected within a year that have not received an inspection in the last 3 years?
+* **Fire Risk Score Window.**  Gives the risk score of the individual addressed searched.  (Will have to do some refinements on how the score is represented visually/narratively.) Model: [WalkScore](https://www.walkscore.com/)
+* **Tips and Recommendations for Fire Risk Scores.** Displays information about what individuals could do to help improve their score, as well as procedures for improving community standards regarding fire.  (Will probably need the SFFD’s input on this one.)
+* **Knowing your Rights as Tenants and Owners.**  There’s currently a lot of confusion surrounding tenant and owner’s rights.  Bring clarity to the table.
