@@ -1,3 +1,5 @@
+The following are data resources that we have consulted during the course of this project. 
+
 ## DataSF Resources
 
 Datasets:
