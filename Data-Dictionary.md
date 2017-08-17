@@ -6,7 +6,7 @@
 | DataSF | [Fire Inspections](https://data.sfgov.org/Housing-and-Buildings/Fire-Inspections/wb4c-6hwj)                                        | 215K  | 35      | Inspection      |
 | DataSF | [Fire Violations](https://data.sfgov.org/Housing-and-Buildings/Fire-Violations/4zuq-2cbe)                                          | 14.3K | 19      | Violation       |
 | DataSF | [Fire Incidents](https://data.sfgov.org/Public-Safety/Fire-Incidents/wr8u-xric)                                                    | 439K  | 63      | Incident        |
-| DataSF | [Restaurant Scores - LIVES Standard](https://data.sfgov.org/Health-and-Social-Services/Restaurant-Scores-LIVES-Standard/pyih-qa8i) | 53.7K | 17      |                 |
+| DataSF | [Restaurant Scores - LIVES Standard](https://data.sfgov.org/Health-and-Social-Services/Restaurant-Scores-LIVES-Standard/pyih-qa8i) | 53.7K | 17      | Inspection                |
 | DataSF | [Appeals to the Rent Board](https://data.sfgov.org/Housing-and-Buildings/Appeals-to-the-Rent-Board/w2ze-eag5)                      | 4,338 | 10      | Appeal          |
 | DataSF | [Petitions to the Rent Board](https://data.sfgov.org/Housing-and-Buildings/Petitions-to-the-Rent-Board/6swy-cmkq)                  | 43.9K | 43      | Petition        |
 | DataSF | [Eviction Notices](https://data.sfgov.org/Housing-and-Buildings/Eviction-Notices/5cei-gny5)                                        | 37.7K | 29      | Eviction Notice |
