@@ -1,0 +1,10 @@
+## Welcome to the Wiki for the San Francisco Fire Risk Project! 
+
+This project attempts to model and acquire data from SF OpenData - and other sources - to predict the relative risk of fire in San Francisco’s buildings and public spaces.
+
+The mapping software will allow the user to type in an address and see fire-related risks and incidences around their area, as well as provide recommendations by fire safety experts in cases where there may be a high enough score to warrant preventive actions.
+
+## Table of Contents
+* Project Background
+* Data Dictionary
+* Model Descriptio
