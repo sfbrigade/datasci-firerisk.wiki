@@ -12,3 +12,10 @@ Datasets:
 | DataSF | [Appeals to the Rent Board](https://data.sfgov.org/Housing-and-Buildings/Appeals-to-the-Rent-Board/w2ze-eag5)                      | 4,338 | 10      | Appeal          |
 | DataSF | [Petitions to the Rent Board](https://data.sfgov.org/Housing-and-Buildings/Petitions-to-the-Rent-Board/6swy-cmkq)                  | 43.9K | 43      | Petition        |
 | DataSF | [Eviction Notices](https://data.sfgov.org/Housing-and-Buildings/Eviction-Notices/5cei-gny5)                                        | 37.7K | 29      | Eviction Notice |
+
+Maps:
+* [Land Use](https://data.sfgov.org/Housing-and-Buildings/Land-Use/us3s-fp9q)
+
+External Links:
+
+* [San Francisco Property Information Map](https://data.sfgov.org/Housing-and-Buildings/San-Francisco-Property-Information-Map/i8ew-h6z7#)
