@@ -7,5 +7,5 @@ The mapping software will allow the user to type in an address and see fire-rela
 ## Table of Contents
 * [Project Background](https://github.com/sfbrigade/datasci-firerisk/wiki/Project-Background)
 * Project Workflow
-* Data Dictionary
+* [Data Dictionary](https://github.com/sfbrigade/datasci-firerisk/wiki/Data-Dictionary)
 * Model Overview
