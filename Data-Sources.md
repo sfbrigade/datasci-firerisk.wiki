@@ -14,9 +14,13 @@ Datasets:
 | Rent Arbitration Board | [Appeals to the Rent Board](https://data.sfgov.org/Housing-and-Buildings/Appeals-to-the-Rent-Board/w2ze-eag5)                      | 4,338 | 10      | Appeal          |
 | Rent Arbitration Board | [Petitions to the Rent Board](https://data.sfgov.org/Housing-and-Buildings/Petitions-to-the-Rent-Board/6swy-cmkq)                  | 43.9K | 43      | Petition        |
 | Rent Arbitration Board | [Eviction Notices](https://data.sfgov.org/Housing-and-Buildings/Eviction-Notices/5cei-gny5)                                        | 37.7K | 29      | Eviction Notice |
+| Building Inspection | [Building Permits](https://data.sfgov.org/Housing-and-Buildings/Building-Permits/i98e-djp9#)                                       | 1.02M | 39      | Permit        |
+| Fire Department | [Fire Safety Complaints](https://data.sfgov.org/Housing-and-Buildings/Fire-Safety-Complaints/2wsq-7wmv)                            | 32.1K | 19      | Complaint     |
+
 
 Maps:
 * [Land Use](https://data.sfgov.org/Housing-and-Buildings/Land-Use/us3s-fp9q)
+* [Building Footprints](https://data.sfgov.org/Housing-and-Buildings/Building-Footprints/72ai-zege)
 
 External Links:
 
