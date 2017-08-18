@@ -5,6 +5,7 @@ The following are articles and resources related to fire risk shared by project 
 * [East Bay Times: "‘Huge failure’: 80 percent of Oakland firefighter warnings of unsafe buildings go unchecked"](http://www.eastbaytimes.com/2017/07/16/huge-failure-80-percent-of-oakland-firefighter-warnings-of-unsafe-buildings-go-unchecked/)
 * [Enigma Blog: "Smoke Signals: Open Data and Analytics for Preventing Fire Deaths"](https://www.enigma.com/blog/smoke-signals-open-data-and-analytics-for-preventing-fire-deaths)
 * [KQED News: "2014 Mission Bay Fire: A Threat Remembered, and Lessons Learned"](https://ww2.kqed.org/news/2015/03/11/mission-bay-fire-a-year-later/)
+* [KQED News: "Oakland Firefighters Control Yet Another Huge Construction Blaze"](https://ww2.kqed.org/news/2017/07/07/oakland-firefighters-control-yet-another-huge-construction-blaze/)
 * [Mercury News: "10 years after San Jose’s worst fire"](http://www.mercurynews.com/2012/08/18/10-years-after-san-joses-worst-fire/)
 * [SFGate: "4 fires, 4 arsons at half-done housing sites in Oakland"](http://www.sfchronicle.com/bayarea/article/Oakland-construction-fire-just-the-latest-11272591.php?ipid=articlerecirc)
 * [SFGate: "A new report suggests a fire risk inside San Francisco's leaning, sinking skyscraper"](http://m.sfgate.com/technology/businessinsider/article/A-new-report-suggests-a-fire-risk-inside-San-11278882.php)
