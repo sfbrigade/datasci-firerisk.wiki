@@ -10,4 +10,4 @@ The mapping software will allow the user to type in an address and see fire-rela
 * [Data Sources](https://github.com/sfbrigade/datasci-firerisk/wiki/Data-Sources)
 * Data Dictionary
 * Current Model Overview
-* Further Reading
+* [Further Reading](https://github.com/sfbrigade/datasci-firerisk/wiki/Further-Reading)
