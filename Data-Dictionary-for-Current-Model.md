@@ -1,4 +1,6 @@
-The following are variable names and definitions for the data that will be used to train and test our machine learning model. As more features are added to the model, more variables will be added to the dataset. The variable definitions below will be updated accordingly.
+The following are variable names and definitions for the data that will be used to train and test our machine learning model. 
+
+As more features are added to the model, more variables will be added to the dataset. The variable definitions below will be updated accordingly.
 
 | Variable Name        | Definition                                                                                                                                                                                                                    | Data Type                       |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|
