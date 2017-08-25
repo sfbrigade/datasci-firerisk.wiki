@@ -20,7 +20,11 @@ We are trying to build a web map using data from SF Open Data to help the genera
 
 ## Background
 
-[Add more content]
+**[Add more content]**
+
+This project is modeled after [Data Science for Social Good's (DSSG) Firebird Project](http://firebird.gatech.edu/) in Atlanta, GA. Consultation is occasionally provided by members of the DSSG and former members of the Atlanta project. For additional information about the Atlanta Firebird Project, see:
+* [Project GitHub repository](https://github.com/DSSG-Firebird)
+* [Project Paper](http://firebird.gatech.edu/KDD16_Firebird.pdf)
 
 ## Map Visualization Wishlist
 
