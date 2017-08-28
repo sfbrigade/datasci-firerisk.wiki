@@ -23,7 +23,7 @@ This project is modeled after [Data Science for Social Good's (DSSG) Firebird Pr
 * [Project GitHub repository](https://github.com/DSSG-Firebird)
 * [Project Paper](http://firebird.gatech.edu/KDD16_Firebird.pdf)
 
-According to the Firebird Project, here are some of the top attributes that seem to contribute to Fire Risk.
+According to the Firebird Project, here are some of the top attributes that seem to contribute to fire risk.
 
 * Floor Size (Larger = Higher Risk)
 * Land Area (?)
@@ -35,7 +35,7 @@ According to the Firebird Project, here are some of the top attributes that seem
 * Lot Size (Larger = Higher Risk)
 * Number of Living Units (More = Higher Risk)
 
-Additional insights about attributes after conversations and research related to fire-risk:
+Additional insights about attributes after conversations and research related to fire risk:
 
 * Number of dependents (Children contribute to Risk)
 
