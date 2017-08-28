@@ -45,7 +45,7 @@ Additional insights about attributes after conversations and research related to
 
 * [Some research](https://reports.mysidewalk.com/64dc3a14d1) shows that linguistics may also be an indicator of risk.  "Linguistically-Isolated Households" may be at risk due to miscommunications/misunderstandings in fire code.
 
-[Exploratory Data Analysis](http://rpubs.com/sammyds/200246) (EDA)
+[Exploratory Data Analysis (EDA)](http://rpubs.com/sammyds/200246)
 
 * 40%+ of all reported fire incidents in San Francisco are false alarms.  5x the national average.  Reasons TBD.
 
@@ -53,7 +53,7 @@ Additional insights about attributes after conversations and research related to
 
 * Cooking and rubbish fires make up the vast majority of actual fire incidents.
 
-* Fire happen more often during the night (~6pm) and less during early mornings (~5am).
+* Fires happen more often during the night (~6pm) and less during early mornings (~5am).
 
 ## Map Visualization Wishlist
 
