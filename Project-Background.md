@@ -38,17 +38,25 @@ According to the Firebird Project, here are some of the top attributes that seem
 * Lot Size (Larger = Higher Risk)
 * Number of Living Units (More = Higher Risk)
 
-Additional insights about attributes after conversations with fire experts:
+Additional insights about attributes after conversations and research related to fire-risk:
 
 * Number of dependents (Children contribute to Risk)
 
-* Population density leads to higher risk, but fire departments prioritize buildings based on density as well. (To minimize loss of life.)
+* Population density leads to higher risk, but fire departments prioritize buildings based on density as well, in order to minimize the loss of life.
 
 * Incidents such as the Ghost Ship Fire may have happened because it was technically "off the grid" -- its conditions did not show up in the fire departments' usual inspection and fire fighting priorities.
+
+* [Some research](https://reports.mysidewalk.com/64dc3a14d1) shows that linguistics may also be an indicator of risk.  "Linguistically-Isolated Households" may be at risk due to miscommunications/misunderstandings in fire code.
 
 [Exploratory Data Analysis](http://rpubs.com/sammyds/200246) (EDA)
 
 * 40%+ of all reported fire incidents in San Francisco are false alarms.  5x the national average.  Reasons TBD.
+
+* Fire incidents in Tenderloin, Mission, and other low-income areas tend to have higher fire rates.  Fires in public spaces tend to be very low. (Probably due to the SFFD's prioritization.)
+
+* Cooking and rubbish fires make up the vast majority of actual fire incidents.
+
+* Fire happen more often during the night (~6pm) and less during early mornings (~5am).
 
 ## Map Visualization Wishlist
 
