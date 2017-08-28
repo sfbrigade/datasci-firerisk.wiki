@@ -61,3 +61,9 @@ Additional insights about attributes after conversations and research related to
 * **Fire Risk Score Window.**  Gives the risk score of the individual addressed searched.  (Will have to do some refinements on how the score is represented visually/narratively.) Model: [WalkScore](https://www.walkscore.com/)
 * **Tips and Recommendations for Fire Risk Scores.** Displays information about what individuals could do to help improve their score, as well as procedures for improving community standards regarding fire.  (Will probably need the SFFD’s input on this one.)
 * **Knowing your Rights as Tenants and Owners.**  There’s currently a lot of confusion surrounding tenant and owner’s rights.  Bring clarity to the table.
+
+Visualization Mock-up (Scores May Not be Accurate)
+
+[CartoDB Mockup](https://sheffieldhale.carto.com/viz/c4d9c6b4-35f9-11e7-bb67-0e3a376473ab/public_map) by Sheffield Hale
+
+![Fire Model CartoDB Mockup](http://product.ryangtanaka.com/images/sffireriskcartodb.png)
