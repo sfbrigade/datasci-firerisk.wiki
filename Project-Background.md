@@ -26,6 +26,26 @@ This project is modeled after [Data Science for Social Good's (DSSG) Firebird Pr
 * [Project GitHub repository](https://github.com/DSSG-Firebird)
 * [Project Paper](http://firebird.gatech.edu/KDD16_Firebird.pdf)
 
+According to the Firebird Project, here are some of the top attributes that seem to contribute to Fire Risk.
+
+* Floor Size (Larger = Higher Risk)
+* Land Area (?)
+* Number of Units (More = Higher Risk)
+* Appraised Value (Higher Value = Lower Risk)
+* Number of Buildings (More = Higher Risk)
+* Total Taxes (Higher = Lower Risk)
+* Property Type is Multi-Family (If Multi-Family = Higher Risk)
+* Lot Size (Larger = Higher Risk)
+* Number of Living Units (More = Higher Risk)
+
+Additional insights after conversations with fire experts:
+
+* # of dependents (Children contribute to Risk)
+
+[Exploratory Data Analysis](http://rpubs.com/sammyds/200246) (EDA)
+
+* 40%+ of all reported fire incidents in San Francisco are false alarms.  5x the national average.  Reasons TBD.
+
 ## Map Visualization Wishlist
 
 * **Recommendations on where to inspect next.**  Ex. Riskiest properties that can be inspected within a year that have not received an inspection in the last 3 years?
