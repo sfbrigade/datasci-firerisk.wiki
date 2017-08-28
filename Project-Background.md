@@ -38,9 +38,13 @@ According to the Firebird Project, here are some of the top attributes that seem
 * Lot Size (Larger = Higher Risk)
 * Number of Living Units (More = Higher Risk)
 
-Additional insights after conversations with fire experts:
+Additional insights about attributes after conversations with fire experts:
 
-* # of dependents (Children contribute to Risk)
+* Number of dependents (Children contribute to Risk)
+
+* Population density leads to higher risk, but fire departments prioritize buildings based on density as well. (To minimize loss of life.)
+
+* Incidents such as the Ghost Ship Fire may have happened because it was technically "off the grid" -- its conditions did not show up in the fire departments' usual inspection and fire fighting priorities.
 
 [Exploratory Data Analysis](http://rpubs.com/sammyds/200246) (EDA)
 
