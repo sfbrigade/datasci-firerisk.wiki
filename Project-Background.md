@@ -65,3 +65,5 @@ Additional insights about attributes after conversations and research related to
 [CartoDB Visualization Mockup](https://sheffieldhale.carto.com/viz/c4d9c6b4-35f9-11e7-bb67-0e3a376473ab/public_map) by Sheffield Hale (This map uses preliminary data, so scores may not be accurate.)
 
 ![Fire Model CartoDB Mockup](http://product.ryangtanaka.com/images/sffireriskcartodb.png)
+
+[Documentation on Google Docs (Depreciated)](https://docs.google.com/document/d/1yLQrG6fyxGw2z1n9ikM---qfl7bAh7MoZ2DOMosu_NU/edit)
