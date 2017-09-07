@@ -11,8 +11,13 @@ The following are articles and resources related to fire risk shared by project 
 * [SFGate: "A new report suggests a fire risk inside San Francisco's leaning, sinking skyscraper"](http://m.sfgate.com/technology/businessinsider/article/A-new-report-suggests-a-fire-risk-inside-San-11278882.php)
 * [SFGate: "Oakland fires put insurers on watch"](http://www.sfchronicle.com/business/article/Oakland-fires-put-insurers-on-watch-11273968.php#photo-13202651)
 
+http://www.govtech.com/public-safety/Oakland-Calif-Fire-Department-Blames-Software-for-Inspection-Lapses.html
+
+https://ww2.kqed.org/news/2017/01/12/ghost-ship-fire-prompts-sffd-to-consider-random-warehouse-inspections/
+
 FIRE SAFETY INSPECTIONS IN SAN FRANCISCO: A TALE OF TWO DEPARTMENTS: DEPARTMENT OF BUILDING INSPECTION & SAN FRANCISCO FIRE DEPARTMENT June 2016
 http://civilgrandjury.sfgov.org/2015_2016/2015-16_CGJ_Final_Report_Building_Fire_Safety_Inspection_7_21_16.pdf
+http://ww2.kqed.org/news/2016/07/22/s-f-needs-to-improve-on-fire-inspections-civil-grand-jury-says/?utm_source=dlvr.it&utm_medium=twitter&utm_campaign=kqednews
 
 Fire Safety Task Force Final Report 01-19-16.pdf
 http://sfdbi.org/sites/default/files/Fire%20Safety%20Task%20Force%20Final%20Report%2001-19-16.pdf
