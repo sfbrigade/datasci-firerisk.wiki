@@ -66,4 +66,4 @@ Additional insights about attributes after conversations and research related to
 
 ![Fire Model CartoDB Mockup](http://product.ryangtanaka.com/images/sffireriskcartodb.png)
 
-[Documentation on Google Docs (Depreciated)](https://docs.google.com/document/d/1yLQrG6fyxGw2z1n9ikM---qfl7bAh7MoZ2DOMosu_NU/edit)
+[Documentation on Google Docs (Deprecated)](https://docs.google.com/document/d/1yLQrG6fyxGw2z1n9ikM---qfl7bAh7MoZ2DOMosu_NU/edit)
