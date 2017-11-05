@@ -1,11 +1,8 @@
 The following are articles and resources related to fire risk shared by project members on the `datasci-firerisk` Slack channel:
 
 San Francisco:
-
-FIRE SAFETY INSPECTIONS IN SAN FRANCISCO: A TALE OF TWO DEPARTMENTS: DEPARTMENT OF BUILDING INSPECTION & SAN FRANCISCO FIRE DEPARTMENT June 2016
-http://civilgrandjury.sfgov.org/2015_2016/2015-16_CGJ_Final_Report_Building_Fire_Safety_Inspection_7_21_16.pdf
-http://ww2.kqed.org/news/2016/07/22/s-f-needs-to-improve-on-fire-inspections-civil-grand-jury-says/?utm_source=dlvr.it&utm_medium=twitter&utm_campaign=kqednews
-
+* [Fire Safety Inspections in San Francisco: A Tale of Two Departments: Department of Building Inspection & San Francisco Fire Department June 2016](http://civilgrandjury.sfgov.org/2015_2016/2015-16_CGJ_Final_Report_Building_Fire_Safety_Inspection_7_21_16.pdf)
+* [KQED News: "S.F. Needs to Improve on Fire Inspections, Civil Grand Jury Says"](http://ww2.kqed.org/news/2016/07/22/s-f-needs-to-improve-on-fire-inspections-civil-grand-jury-says/?utm_source=dlvr.it&utm_medium=twitter&utm_campaign=kqednews)
 * [Fire Safety Task Force Final Report 01-19-16](http://sfdbi.org/sites/default/files/Fire%20Safety%20Task%20Force%20Final%20Report%2001-19-16.pdf)
 * [KQED News: "Ghost Ship Fire Prompts SFFD to Consider Random Warehouse Inspections"](https://ww2.kqed.org/news/2017/01/12/ghost-ship-fire-prompts-sffd-to-consider-random-warehouse-inspections/)
 * [KQED News: "2014 Mission Bay Fire: A Threat Remembered, and Lessons Learned"](https://ww2.kqed.org/news/2015/03/11/mission-bay-fire-a-year-later/)
