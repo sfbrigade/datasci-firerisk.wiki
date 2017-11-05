@@ -6,15 +6,13 @@ FIRE SAFETY INSPECTIONS IN SAN FRANCISCO: A TALE OF TWO DEPARTMENTS: DEPARTMENT 
 http://civilgrandjury.sfgov.org/2015_2016/2015-16_CGJ_Final_Report_Building_Fire_Safety_Inspection_7_21_16.pdf
 http://ww2.kqed.org/news/2016/07/22/s-f-needs-to-improve-on-fire-inspections-civil-grand-jury-says/?utm_source=dlvr.it&utm_medium=twitter&utm_campaign=kqednews
 
-Fire Safety Task Force Final Report 01-19-16.pdf
-http://sfdbi.org/sites/default/files/Fire%20Safety%20Task%20Force%20Final%20Report%2001-19-16.pdf
-https://ww2.kqed.org/news/2017/01/12/ghost-ship-fire-prompts-sffd-to-consider-random-warehouse-inspections/
-
+* [Fire Safety Task Force Final Report 01-19-16](http://sfdbi.org/sites/default/files/Fire%20Safety%20Task%20Force%20Final%20Report%2001-19-16.pdf)
+* [KQED News: "Ghost Ship Fire Prompts SFFD to Consider Random Warehouse Inspections"](https://ww2.kqed.org/news/2017/01/12/ghost-ship-fire-prompts-sffd-to-consider-random-warehouse-inspections/)
 * [KQED News: "2014 Mission Bay Fire: A Threat Remembered, and Lessons Learned"](https://ww2.kqed.org/news/2015/03/11/mission-bay-fire-a-year-later/)
 * [SFGate: "A new report suggests a fire risk inside San Francisco's leaning, sinking skyscraper"](http://m.sfgate.com/technology/businessinsider/article/A-new-report-suggests-a-fire-risk-inside-San-11278882.php)
 
 Oakland:
-http://www.govtech.com/public-safety/Oakland-Calif-Fire-Department-Blames-Software-for-Inspection-Lapses.html
+* [GT: "Oakland, Calif., Fire Department Blames Software for Inspection Lapses"](http://www.govtech.com/public-safety/Oakland-Calif-Fire-Department-Blames-Software-for-Inspection-Lapses.html)
 * [SFGate: "Oakland fires put insurers on watch"](http://www.sfchronicle.com/business/article/Oakland-fires-put-insurers-on-watch-11273968.php#photo-13202651)
 * [East Bay Times: "‘Huge failure’: 80 percent of Oakland firefighter warnings of unsafe buildings go unchecked"](http://www.eastbaytimes.com/2017/07/16/huge-failure-80-percent-of-oakland-firefighter-warnings-of-unsafe-buildings-go-unchecked/)
 * [SFGate: "4 fires, 4 arsons at half-done housing sites in Oakland"](http://www.sfchronicle.com/bayarea/article/Oakland-construction-fire-just-the-latest-11272591.php?ipid=articlerecirc)
@@ -29,4 +27,4 @@ New Orleans:
 * [American Red Cross: "What is the Home Fire Campaign?"](http://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire/prevent-home-fire#About)
 
 New York:
-http://www.govtech.com/public-safety/New-York-City-Fights-Fire-with-Data.html
+* [GT: "New York City Fights Fire with Data"](http://www.govtech.com/public-safety/New-York-City-Fights-Fire-with-Data.html)
