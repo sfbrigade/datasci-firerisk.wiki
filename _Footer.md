@@ -6,3 +6,6 @@ Current Table Used for Visualization
 
 Current Raw Master File
 /masterdf_inc_census_tract.csv (Most recent master file that has been cleaned and normalized, ready for modeling.)
+
+Current Raw Master File with US Census Data
+/masterdf_111517.csv
