@@ -2,7 +2,7 @@ Current file storage
 https://drive.google.com/drive/u/0/folders/0B7ce50Tgcva8T2JNdTlxdi1hRXc
 
 Current Table Used for Visualization
-/Model_Visualization/visualization_table_V2.csv
+/Model_Visualization/visualization_table_V2.csv (Table uses Enterprise Addressing System [EAS] to identify building and address locations.)
 
 Current Raw Master File
-/masterdf_inc_census_tract.csv
+/masterdf_inc_census_tract.csv (Most recent master file that has been cleaned and normalized, ready for modeling.)
