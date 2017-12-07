@@ -1,1 +1,1 @@
-[What is the current machine learning model?]
+Carto Visualization Sample (https://sf-fire-risk.carto.com/builder/c3e7dcb0-0acd-4575-9011-a9240208cd49)
